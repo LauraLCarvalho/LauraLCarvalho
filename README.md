@@ -1,7 +1,4 @@
 
-<!--
-**LauraLCarvalho/LauraLCarvalho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Hi, I'm Laura! 👋
 
 A Computer Science undergrad at **CESAR School** in Recife, Brazil, curious about how brains and machines learn.
