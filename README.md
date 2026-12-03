@@ -21,9 +21,12 @@
 ## Programming Languages 
 
 ![Python](https://img.shields.io/badge/Python-1BB5C9?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F2B544?style=for-the-badge&logo=javascript&logoColor=white)
+
+## Web Development 
+
 ![HTML5](https://img.shields.io/badge/HTML5-0B5FA5?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-F28DB8?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F2B544?style=for-the-badge&logo=javascript&logoColor=white)
 
 ## Tools I Use
 
