@@ -37,16 +37,9 @@
 ![Notion](https://img.shields.io/badge/Notion-F2B544?style=for-the-badge&logo=notion&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-0B5FA5?style=for-the-badge&logo=trello&logoColor=white)
 
-## GitHub Stats 📊
+## GitHub Stats 
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=LauraLCarvalho&show_icons=true&hide_border=true&bg_color=0B3D7A&title_color=FFD166&icon_color=FF9ECF&text_color=FFFFFF&border_radius=12" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LauraLCarvalho&layout=compact&hide_border=true&bg_color=0B3D7A&title_color=FFD166&text_color=FFFFFF&border_radius=12" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=LauraLCarvalho&background=0B3D7A&ring=FF9ECF&fire=FFD166&currStreakNum=FFFFFF&currStreakLabel=FFD166&sideNums=FFFFFF&sideLabels=FFD166&dates=BFE9F5&hide_border=true&border_radius=12" alt="GitHub streak"/>
-
-</div>
+<div align="center"> <img src="https://streak-stats.demolab.com?user=LauraLCarvalho&background=0B3D7A&ring=FF9ECF&fire=FFD166&currStreakNum=FFFFFF&currStreakLabel=FFD166&sideNums=FFFFFF&sideLabels=FFD166&dates=BFE9F5&hide_border=true&border_radius=12" alt="GitHub streak"/> </div>
 
 ## Let's Connect 
 
