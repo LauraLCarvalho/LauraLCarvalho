@@ -16,7 +16,7 @@
 🧠 Interested in **AI**, **neuroscience** and **inclusive education** <br/>
 🎓 Studying **Computer Science** at CESAR School <br/>
 🌎 I speak **Portuguese, English and Spanish** <br/>
-🌱 Learning and building projects with Python, HTML, CSS and JavaScript
+⌨️ Learning and building projects with Python, HTML, CSS and JavaScript
 
 ## Programming Languages 
 
