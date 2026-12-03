@@ -2,30 +2,30 @@
 
 <img src="./banner-film.gif" alt="Presenting - Laura's GitHub" width="100%"/>
 
-<img src="https://komarev.com/ghpvc/?username=LauraLCarvalho&label=VISITS&color=1BB5C9&style=for-the-badge" alt="Profile visits"/>
+
 
 <br/>
 
-<h1 align="center">Hi there! I'm Laura</h1>
-<h3 align="center">Computer Science Student</h3>
+<h1 align="center">Hello, and Welcome!</h1>
+<h3 align="center">I'm Laura, a Computer Science Student at CESAR School </h3>
 
 </div>
 
-## About me ✨
+## About me 
 
 🧠 Interested in **AI**, **neuroscience** and **inclusive education** <br/>
 🎓 Studying **Computer Science** at CESAR School <br/>
 🌎 I speak **Portuguese, English and Spanish** <br/>
 🌱 Learning and building projects with Python, HTML, CSS and JavaScript
 
-## Programming Languages ⌨️
+## Programming Languages 
 
 ![Python](https://img.shields.io/badge/Python-1BB5C9?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-0B5FA5?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-F28DB8?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F2B544?style=for-the-badge&logo=javascript&logoColor=white)
 
-## Tools 🛠️
+## Tools I Use
 
 ![VS Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0B5FA5?style=for-the-badge&logo=vsc&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F28DB8?style=for-the-badge&logo=git&logoColor=white)
