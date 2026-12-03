@@ -6,8 +6,8 @@
 
 <br/>
 
-<h1 align="center">Hello, and Welcome!</h1>
-<h3 align="center">I'm Laura, a Computer Science Student at CESAR School </h3>
+<h1 align="center">🎬Cast: one curious CS student</h1>
+<h3 align="center">Welcome to my GitHub; I'm Laura! </h3>
 
 </div>
 
